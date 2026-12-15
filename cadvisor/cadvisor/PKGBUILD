@@ -2,8 +2,8 @@
 pkgname=('cadvisor')
 _srcname='cadvisor'
 pkgdesc='Analyzes resource usage and performance characteristics of running containers'
-pkgver='0.56.2'
-_commit='7cbdee9260c4292d5d27d00416ce8a7dc1dc12a0'
+pkgver='0.61.1'
+_commit='ddc2d54b368b1b68df8c40a675281480403bd5f1'
 pkgrel='1'
 arch=('i686' 'x86_64')
 url="https://github.com/google/${_srcname}"
